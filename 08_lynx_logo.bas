@@ -204,7 +204,7 @@
 2130   LET r=1
 2140   PRINT @ 50,0;
 2150   REPEAT
-2160     PRINT TAB 30;r". ";D$(u)
+2160     PRINT TAB 30;r;". ";D$(u)
 2170     LET r=r+1,u=u+1
 2180   UNTIL D$(u-1)="EN"
 2190 ENDPROC
