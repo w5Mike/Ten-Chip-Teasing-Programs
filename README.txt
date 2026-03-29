@@ -1,8 +1,10 @@
 TEN CHIP-TEASING GAMES FOR THE LYNX
 (c) Reading Lynx User Group 1985
 
-Transcribed from the original booklet. All programs run on the 48k and 96k Lynx
-unless otherwise stated. Othello and Hangman require the 96k Lynx.
+Transcribed from the original booklet (using AI). All programs run on the 48k 
+and 96k Lynx unless otherwise stated. Othello and Hangman require the 96k Lynx.
+
+*** THESE FILES MAY CONTAIN BUGS AND TRANSCRIPTION ERRORS. ***
 
 FILES AND DESCRIPTIONS
 ----------------------
